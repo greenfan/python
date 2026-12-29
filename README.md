@@ -58,12 +58,12 @@ UNPA does not read DNS over TCP, IPv6 answers, QUIC handshakes, or names hidden 
 ## Screenshots
 
 <p align="center">
-  <img src="./_screenshot00.png" alt="Privileged UNPA view with DNS replies and process groups" width="31%" />
-  <img src="./_screenshot01.png" alt="Privileged UNPA view with live rates and connection rows" width="31%" />
-  <img src="./_screenshot02.png" alt="Unprivileged UNPA view with estimated packet counts" width="31%" />
+  <img src="./_screenshot00.png" alt="Grouped packet capture with the live DNS panel" width="31%" />
+  <img src="./_screenshot01.png" alt="DNS reply view with names and IPv4 answers" width="31%" />
+  <img src="./_screenshot02.png" alt="Unprivileged polling view with estimated packet counts" width="31%" />
 </p>
 
-<p align="center"><em>Earlier capture and polling views. Privileged capture is on the left and center; polling is on the right.</em></p>
+<p align="center"><em>Grouped capture with DNS, the DNS reply view, and unprivileged polling.</em></p>
 
 ## Development
 
